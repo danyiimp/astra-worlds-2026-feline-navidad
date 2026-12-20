@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#110f19">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 2L38 19L57 20L42 33L48 52L32 41L16 52L22 33L7 20L26 19Z' fill='%23f8ce79'/%3E%3C/svg%3E">
+  <title>Feline Navidad · You Are the Tree</title>
+  <link href="./src/style.css" rel="stylesheet">
+</head>
+<body>
+  <canvas id="world" aria-label="Feline Navidad, an interactive Christmas Eve"></canvas>
+  <div id="cover" class="title" role="status">
+    <picture>
+      <source media="(max-aspect-ratio: 3/5)" srcset="./src/plates/portrait.jpg">
+      <source media="(max-aspect-ratio: 1/1)" srcset="./src/plates/vertical.jpg">
+      <source media="(max-aspect-ratio: 31/20)" srcset="./src/plates/tablet.jpg">
+      <source media="(min-aspect-ratio: 2/1)" srcset="./src/plates/wide.jpg">
+      <img src="./src/plates/opening.jpg" fetchpriority="high" alt="">
+    </picture>
+    <section class="intro">
+      <svg viewBox="0 0 280 26" class="sprig" fill="currentColor" aria-hidden="true">
+  <path id="line" d="M0 13Q68 11 110 12L96 5Q105 6 116 12h5v2h-5Q105 20 96 21l14-7Q64 15 0 13M91 13 80 7q8 1 17 6-9 5-17 6Z"/>
+  <use href="#line" transform="translate(280 0) scale(-1 1)"/>
+  <path d="m140 0 2.7 10.3L153 13l-10.3 2.7L140 26l-2.7-10.3L127 13l10.3-2.7Z"/>
+  </svg>
+      <h1>Feline <em>Navidad</em></h1>
+      <p>You’re the tree. Save the ornaments!</p>
+      <div class="warming" aria-label="Lighting the tree"></div>
+    </section>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

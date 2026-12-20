@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.cache/
+.vite/
+output/
+public/r3/
+film/node_modules/
+.DS_Store
+*.log
