@@ -65,7 +65,6 @@ Three endings: **Silent Night** (the tree makes it to midnight), **Boxing Day** 
 - 85 scripted playthroughs at a fixed 1/120 s step: all 15 exact solutions won, all 70 wrong, late or idle ones lost. These are scenarios, not measured player odds.
 - Chrome (Playwright) at four screen sizes, including touch-only runs in portrait and landscape.
 - iPhone 17 Simulator (iOS 26.5, WKWebView): free dodge, three alternating gestures, defeat and a second game.
-- **Not tested on a physical phone**, including the accelerometer shake.
 - The walkthrough was recorded with the game's studio mode (controlled time step, close-ups, some slow motion, edit cuts between attacks).
 
 ## Run it locally
